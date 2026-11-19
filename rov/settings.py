@@ -34,7 +34,7 @@ WAIT_PRINT_PERIOD = 2.0        # s   between "Waiting for ..." messages
 
 # ---------------- camera ----------------
 VIDEO_SIZE = (1920, 1080)       # px  (v2 camera now, HQ camera later: picamera2 picks a matching mode)
-FPS = 30                       # frames/s
+FPS = 50                       # frames/s
 BITRATE = 4_000_000            # bit/s -- ~4 % of the 100 Mbit/s tether link
 IPERIOD = 15                   # frames between I-frames (0.5 s at 30 fps): faster recovery from loss
 HFLIP = True                  # set True if the image is mirrored once mounted
