@@ -33,9 +33,9 @@ PRINT_PERIOD = 1 / 2           # s   telemetry + command lines printed at 2 Hz
 WAIT_PRINT_PERIOD = 2.0        # s   between "Waiting for ..." messages
 
 # ---------------- camera ----------------
-VIDEO_SIZE = (1920, 1080)       # px  (v2 camera now, HQ camera later: picamera2 picks a matching mode)
-FPS = 50                       # frames/s
-BITRATE = 4_000_000            # bit/s -- ~4 % of the 100 Mbit/s tether link
+VIDEO_SIZE = (1280, 720)       # px  (HQ camera IMX477: picamera2 picks a matching sensor mode)
+FPS = 30                       # frames/s -- well inside the Pi 4 H.264 encoder's limit
+BITRATE = 3_000_000            # bit/s -- plenty for 720p30, ~3 % of the 100 Mbit/s link
 IPERIOD = 15                   # frames between I-frames (0.5 s at 30 fps): faster recovery from loss
 HFLIP = True                  # set True if the image is mirrored once mounted
 VFLIP = True                  # set True (with HFLIP) if the camera is mounted upside down
